@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+    font-family: 'Nunito Sans';
+}
+
+#container{
+    display: flex;
+}
+
+#left_side img{
+    height: 100%;
+
+}
+
+#right_side{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+#logo{
+    width: 100%;
+    max-width: 420px;
+}
+
+#title{
+    width: 100%;
+    max-width: 420px;
+    margin-bottom: 32px;
+    color: #525252;
+}
+    #title h2{
+        font-size: 36px;
+        font-weight: 700;
+    }
+    #title h4{
+        font-size: 16px;
+        font-weight: 400;
+
+}
+
+#continue_google{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 36px;
+}
+
+#continue_google button{
+    color: #828282;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 45px;
+    width: 100%;
+    max-width: 420px;
+    gap: 13px;
+    border: 1px solid #E8E8E8 ;
+    border-radius: 5px;
+    background-color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#signin_bar{
+    margin-bottom: 36px;
+    color: #A1A1A1;
+
+    font-size: 12px;
+}
+
+.input_box{
+    display: flex;
+    flex-direction: column;
+}
+
+#input_box{
+    display: flex;
+    flex-direction: column;
+    width: 420px;
+    gap: 24px;
+    margin-bottom: 8px;
+}
+
+    #input_box label{
+        font-size: 14px;
+        font-weight: 600;
+        color: #828282;
+    }
+
+    #input_box input{
+        height: 45px;
+        width: 100%;
+        border: 1px solid #DED2D9;
+        border-radius: 5px;
+        padding: 13px 10px;
+    }
+        input::placeholder{
+            color: #e0e0e0;
+        }
+        
+#remember_forgot{
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+        #remember{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        #remember label{
+            color: #A1A1A1;
+            font-size: 12px;
+        }
+
+        #forgot a{
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+#signin{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 100%;
+
+    margin-bottom: 200px;
+
+}
+    #signin button{
+        width: 100%;
+        max-width: 420px;
+        height: 50px;
+        border-radius: 6px;
+        border: none;
+        background-color: #7F265B;
+        color: #ffffff;
+
+        font-weight: 800;
+        font-size: 18px;
+    }
+
+#signup{
+    color: #828282;
+}
+    #signup label{
+        font-size: 18px;
+    }
+
+a{
+    color: #7F265B;
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+    text-decoration-style: dotted;
+}
